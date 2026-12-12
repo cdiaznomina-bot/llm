@@ -1,0 +1,93 @@
+[
+  {
+    "contrato": "SOL-1001",
+    "nombre": "Mariana Robles Pineda",
+    "estatus": "cotización",
+    "fecha_visita": "2026-12-18",
+    "motivo_visita": "Visita técnica para revisar el techo y el centro de carga",
+    "potencia_kw": 4.4,
+    "num_paneles": 8,
+    "marca_inversor": "Heliotek HX-5000",
+    "garantia_inversor_anios": 10,
+    "garantia_paneles_anios": 25,
+    "notas": "Cotización enviada el 9 de diciembre de 2026. Vigencia de 15 días."
+  },
+  {
+    "contrato": "SOL-1002",
+    "nombre": "Ernesto Valdivia Cano",
+    "estatus": "ingeniería",
+    "fecha_visita": null,
+    "motivo_visita": null,
+    "potencia_kw": 6.6,
+    "num_paneles": 12,
+    "marca_inversor": "Voltara S6",
+    "garantia_inversor_anios": 12,
+    "garantia_paneles_anios": 25,
+    "notas": "Se está elaborando el diagrama unifilar y el trámite de interconexión. La fecha de instalación se asigna al terminar la ingeniería."
+  },
+  {
+    "contrato": "SOL-1003",
+    "nombre": "Lucía Bermúdez Tapia",
+    "estatus": "instalación programada",
+    "fecha_visita": "2026-12-21",
+    "motivo_visita": "Instalación del sistema (cuadrilla 2, llegada entre 8:00 y 9:00)",
+    "potencia_kw": 5.5,
+    "num_paneles": 10,
+    "marca_inversor": "Heliotek HX-5000",
+    "garantia_inversor_anios": 10,
+    "garantia_paneles_anios": 25,
+    "notas": "La instalación dura de 1 a 2 días. Se necesita acceso al techo y al centro de carga."
+  },
+  {
+    "contrato": "SOL-1004",
+    "nombre": "Rogelio Santibáñez Lugo",
+    "estatus": "instalado",
+    "fecha_visita": "2027-01-08",
+    "motivo_visita": "Visita de la compañía de luz para el cambio a medidor bidireccional",
+    "potencia_kw": 8.8,
+    "num_paneles": 16,
+    "marca_inversor": "Voltara S10",
+    "garantia_inversor_anios": 12,
+    "garantia_paneles_anios": 25,
+    "notas": "Sistema instalado el 27 de noviembre de 2026. Medidor bidireccional pendiente."
+  },
+  {
+    "contrato": "SOL-1005",
+    "nombre": "Paulina Ochoa Güemes",
+    "estatus": "en garantía",
+    "fecha_visita": null,
+    "motivo_visita": null,
+    "potencia_kw": 3.3,
+    "num_paneles": 6,
+    "marca_inversor": "Brisol Micro M3",
+    "garantia_inversor_anios": 15,
+    "garantia_paneles_anios": 25,
+    "notas": "Sistema instalado el 14 de marzo de 2025 con medidor bidireccional en operación."
+  },
+  {
+    "contrato": "SOL-1006",
+    "nombre": "Comercializadora Tres Encinos",
+    "estatus": "en garantía",
+    "fecha_visita": "2026-12-16",
+    "motivo_visita": "Mantenimiento preventivo anual (limpieza y revisión de conexiones)",
+    "potencia_kw": 22.0,
+    "num_paneles": 40,
+    "marca_inversor": "Voltara T20",
+    "garantia_inversor_anios": 12,
+    "garantia_paneles_anios": 25,
+    "notas": "Sistema instalado el 2 de agosto de 2024. Negocio con tarifa comercial."
+  },
+  {
+    "contrato": "SOL-1007",
+    "nombre": "Abelardo Quiroga Meza",
+    "estatus": "instalación programada",
+    "fecha_visita": "2027-01-12",
+    "motivo_visita": "Instalación del sistema (cuadrilla 1, llegada entre 8:00 y 9:00)",
+    "potencia_kw": 7.7,
+    "num_paneles": 14,
+    "marca_inversor": "Brisol H8",
+    "garantia_inversor_anios": 15,
+    "garantia_paneles_anios": 25,
+    "notas": "Pendiente de confirmar el anticipo del 50% antes de la fecha de instalación."
+  }
+]

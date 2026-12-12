@@ -1,0 +1,13 @@
+# Clave de la API: nunca se sube
+.env
+
+# Entorno virtual
+.venv/
+venv/
+
+# Registro de conversaciones (se genera al usar el asistente)
+registro.csv
+
+# Python
+__pycache__/
+*.pyc
