@@ -12,17 +12,34 @@ Proyecto de la lección "LLM" (Proyecto 3: sistema de atención al cliente autom
 
 ## ¿Cómo funciona?
 
-```mermaid
-flowchart TD
-    A["Mensaje del cliente"] --> B["Clasificar con el LLM: faq, estatus, garantia, queja u otro"]
-    B --> C["Buscar datos del cliente en clientes.json"]
-    C --> D["Armar el prompt: reglas, políticas y datos del cliente"]
-    D --> E["Respuesta del LLM con temperature baja y salida en JSON"]
-    E --> F{"Queja, falla o falta información"}
-    F -->|No| G["Respuesta al cliente"]
-    F -->|Sí| H["Escalamiento: resumen del caso para un asesor humano"]
-    H --> G
-    G --> I["Registro en registro.csv: fecha, contrato, categoría, escalado y tokens"]
+```text
+Mensaje del cliente
+        |
+        v
+Clasificar con el LLM (faq, estatus, garantia, queja u otro)
+        |
+        v
+Buscar datos del cliente en clientes.json
+        |
+        v
+Armar el prompt (reglas, políticas y datos del cliente)
+        |
+        v
+Respuesta del LLM (temperature baja, salida en JSON)
+        |
+        v
+¿Queja, falla o falta información?
+        |
+        +-- No --------------------------------------+
+        |                                            |
+        +-- Sí --> Escalamiento: resumen del caso    |
+                   para un asesor humano             |
+                        |                            |
+                        v                            v
+                   Respuesta al cliente <------------+
+                        |
+                        v
+Registro en registro.csv (fecha, contrato, categoría, escalado y tokens)
 ```
 
 1. **Clasificar:** el LLM clasifica el mensaje en `faq`, `estatus`, `garantia`, `queja` u `otro` y dice si requiere un humano. La salida se pide en JSON y se valida; si viene mal formada, se trata como `otro` y se escala.
